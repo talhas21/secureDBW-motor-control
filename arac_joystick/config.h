@@ -10,7 +10,7 @@ const uint8_t PIN_SERVO = 9, PIN_ENKODER = 2;
 const uint8_t PIN_JOY_X = A2, PIN_JOY_Y = A3, PIN_JOY_SW = 4, PIN_LED = 13;
 
 // ================= JOYSTICK SURUS =================
-const float V_SABIT = 0.45;                 // ileri itince gidilen sabit hiz (m/s). Seri: h0.4; ile degisir
+const float V_SABIT = 0.15;                 // ileri itince gidilen sabit hiz (m/s). Seri: h0.4; ile degisir
 const float V_GERI  = 0.2;                  // geri viteste sabit hiz (m/s)
 const bool  FREN_KESKIN = true;             // true: asagi cekince motor HEMEN kisa devre frene alinir (keskin dur)
                                             // false: eski yumusak fren (hiz FREN_IVME ile rampali iner, sonra serbest)
